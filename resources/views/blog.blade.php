@@ -9,15 +9,18 @@
         body{
             margin: 0;
             padding: 0;
+            background-color: #333;
+            color: white;
+            overscroll-behavior-y: none;
         }
 
         .navbar{
             display: flex;
             justify-content: space-between;
             align-content: center;
-            background-color: #333;
-            color: #ddd;
+            color: white;
             padding: 0 15px;
+            border-bottom: 1px solid #ddd;
         }
 
         .navbar ul{
@@ -32,7 +35,7 @@
 
         .navbar li a{
             text-decoration: none;
-            color: #ddd;
+            color: white;
         }
 
         .blog{
@@ -45,6 +48,12 @@
 
         .blog-content{
             max-width: 600px;
+        }
+        
+        .blog-item img{
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
         }
 
         .blog h1{
@@ -81,8 +90,8 @@
         .footer{
             display: flex;
             justify-content: center;
-            color: #ddd;
-            background: #333; 
+            color: white;
+            border-top: 1px solid #ddd;
         }
     </style>
 </head>
@@ -101,13 +110,13 @@
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
             <div class="blog-card">
                 <div class="blog-item">
-                    <img src="" alt="gambar 1">
+                    <img src="{{ asset('img/Forza Horizon 4 03_09_2026 16_50_37.png')  }}" alt="gambar 1">
                     <h2>Blog ke satu</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                 </div>
 
                 <div class="blog-item">
-                    <img src="" alt="gambar 2">
+                    <img src="{{ asset('img/Forza Horizon 4 02_09_2026 20_08_01.png') }}" alt="gambar 2">
                     <h2>Blog ke dua</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                 </div>

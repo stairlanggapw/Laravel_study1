@@ -60,17 +60,12 @@
         }
 
         input[type=submit] {
-            background-color: #04AA6D;
+            background-color: #5f5f5f;
             color: white;
             padding: 12px 20px;
             border: none;
             cursor: pointer;
         }
-
-        input[type=submit]:hover {
-            background-color: #45a049;
-        }
-
 
         .column {
             float: left;

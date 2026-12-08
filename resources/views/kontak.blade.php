@@ -60,8 +60,8 @@
         }
 
         input[type=submit] {
-            background-color: #5f5f5f;
-            color: white;
+            background-color: #b0b0b0;
+            color: black;
             padding: 12px 20px;
             border: none;
             cursor: pointer;

@@ -96,13 +96,7 @@
     </style>
 </head>
 <body>
-    <nav class="navbar">
-        <h2>Blog Kita.</h2>
-        <ul>
-            <li><a href={{ '/' }}>Home</a></li>
-            <li><a href={{ 'kontak' }}>Kontak</a></li>
-        </ul>
-    </nav>
+    <x-navbar></x-navbar>
 
     <div class="blog">
         <div class="blog-content">

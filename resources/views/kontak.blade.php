@@ -6,6 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Kontak</title>
     <style>
+        @import "tailwindcss";
         body{
             margin: 0;
             padding: 0;

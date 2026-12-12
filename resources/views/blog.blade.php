@@ -10,7 +10,7 @@
             margin: 0;
             padding: 0;
             background-color: #333;
-            color: white;
+            /* color: white; */
             overscroll-behavior-y: none;
         }
 
@@ -38,7 +38,7 @@
             color: white;
         }
 
-        .blog{
+        /* .blog{
             flex: 1;
             display: grid;
             justify-content: center;
@@ -85,7 +85,7 @@
 
         .blog-item p{
             text-align: start;
-        }
+        } */
 
         .footer{
             display: flex;

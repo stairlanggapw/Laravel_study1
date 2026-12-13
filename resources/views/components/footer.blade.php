@@ -8,6 +8,8 @@
     @vite('resouces/css/app.css')
 </head>
 <body>
-    
+    <div class="flex justify-center content-center">
+        <p class="text-sm">© December 2026 Lionel Miracle De Caprio. All Rights Reserved.</p>
+    </div>
 </body>
 </html>

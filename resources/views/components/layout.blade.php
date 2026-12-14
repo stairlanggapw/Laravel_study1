@@ -5,12 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Blog</title>
-    <style>
-        @import "tailwindcss";
-    </style>
+    @vite('resources/css/app.css')
 </head>
 <body class="h-full">
-    <div class="min-h-full">
+    <div class="h-dvh">
         <x-navbar></x-navbar>
         <h1 class="mx-auto max-w-7xl py-6 sm:px-6 lg:px-8 font-bold text-3xl">{{ $title }}</h1>
 
@@ -20,7 +18,7 @@
             </div>
         </main>
         
-        <x-footer></x-footer>
     </div>
+    <x-footer></x-footer>
 </body>
 </html>

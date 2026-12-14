@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    @vite('resources/css/app.css')
+</head>
+<body>
+    <x-navbar></x-navbar>
+    
+    <article class="ml-8 py-8 max-w-md h-dvh">
+        <a href="/post/{{ $post['id'] }}">
+            <h2 class="mb-1 text-xl font-bold text-gray-900">{{ $post['title'] }}</h2>
+        </a>
+        <div class="text-gray-500">
+            <a href="#">{{ $post['author'] }}</a> | 14 December 2026
+        </div>
+        <p class="my-4 font-light">
+            {{ $post['texts'] }}
+        </p>
+            <a href="/post" class="font-medium text-blue-500 hover:underline">&laquo; Readmore</a>
+    </article>
+
+    <x-footer></x-footer>
+</body>
+</html>

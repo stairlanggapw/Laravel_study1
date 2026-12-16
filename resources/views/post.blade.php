@@ -20,9 +20,9 @@
         <p class="my-4 font-light">
             {{ $post['texts'] }}
         </p>
-            <a href="/post" class="font-medium text-blue-500 hover:underline">&laquo; Readmore</a>
+            <a href="/" class="font-medium text-blue-500 hover:underline">&laquo; Back to Blog</a>
     </article>
-
+    
     <x-footer></x-footer>
 </body>
 </html>

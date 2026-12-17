@@ -9,9 +9,9 @@ Route::get('/', function () {
     return view('posts', ['title' => "Blog", "posts" => Post::all()]);
 });
 
-Route::get('/post/{id}', function ($id) {
+Route::get('/post/{post:slug}', function (Post $post) {
 
-    $post = Post::find($id);
+    // $post = Post::find($id);
 
     return view('post', ["title" => "Single Post", "post" => $post]);
 });

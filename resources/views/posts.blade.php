@@ -13,16 +13,16 @@
         
         @foreach ( $posts as $post )
             <article class="py-8 max-w-md border-b border-gray-300">
-                <a href="/post/{{ $post['id'] }}">
+                <a href="/post/{{ $post['slug'] }}">
                     <h2 class="mb-1 text-xl font-bold text-gray-900 hover:underline">{{ $post['title'] }}</h2>
                 </a>
                 <div class="text-gray-500">
-                    <a href="#">{{ $post['author'] }}</a> | 14 December 2026
+                    <a href="#">{{ $post['author'] }}</a> | {{ $post->created_at->diffForHumans() }}
                 </div>
                 <p class="my-4 font-light">
                     {{ Str::limit($post['texts'], 100) }}
                 </p>
-                <a href="/post/{{ $post['id'] }}" class="font-medium text-blue-500 hover:underline">Readmore &raquo;</a>
+                <a href="/post/{{ $post['slug'] }}" class="font-medium text-blue-500 hover:underline">Readmore &raquo;</a>
             </article>
         @endforeach
 

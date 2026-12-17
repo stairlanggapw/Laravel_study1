@@ -11,11 +11,11 @@
     <x-navbar></x-navbar>
     
     <article class="ml-8 py-8 max-w-md h-dvh">
-        <a href="/post/{{ $post['id'] }}">
+        <a href="/post/{{ $post['slug'] }}">
             <h2 class="mb-1 text-xl font-bold text-gray-900">{{ $post['title'] }}</h2>
         </a>
         <div class="text-gray-500">
-            <a href="#">{{ $post['author'] }}</a> | 14 December 2026
+            <a href="#">{{ $post['author'] }}</a> | {{ $post->created_at }}
         </div>
         <p class="my-4 font-light">
             {{ $post['texts'] }}

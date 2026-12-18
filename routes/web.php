@@ -1,19 +1,20 @@
 <?php
 
 use App\Models\Post;
-use Illuminate\Support\Arr;
+use App\Models\User;
 use Illuminate\Support\Facades\Route;
 
 
 Route::get('/', function () {
-    return view('posts', ['title' => "Blog", "posts" => Post::all()]);
+    return view('posts', ['title' => "Blog View", "posts" => Post::all()]);
 });
 
 Route::get('/post/{post:slug}', function (Post $post) {
-
-    // $post = Post::find($id);
-
     return view('post', ["title" => "Single Post", "post" => $post]);
+});
+
+Route::get('/authors/{user}', function (User $user) {
+    return view('posts', ["title" => "Article by ". $user->name, "posts" => $user->posts]);
 });
 
 Route::get('/kontak', function () {

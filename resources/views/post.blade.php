@@ -15,7 +15,7 @@
             <h2 class="mb-1 text-xl font-bold text-gray-900">{{ $post['title'] }}</h2>
         </a>
         <div class="text-gray-500">
-            <a href="#">{{ $post['author'] }}</a> | {{ $post->created_at }}
+            <a href="#">{{ $post->author->name }}</a> | {{ $post->created_at }}
         </div>
         <p class="my-4 font-light">
             {{ $post['texts'] }}

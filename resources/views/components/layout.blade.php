@@ -10,10 +10,9 @@
 <body class="h-full">
     <div class="h-dvh">
         <x-navbar></x-navbar>
-        <h1 class="mx-auto max-w-7xl py-6 sm:px-6 lg:px-8 font-bold text-3xl">{{ $title }}</h1>
 
         <main>
-            <div class="mx-auto max-w-7xl py-6 sm:px-6 lg:px-8">
+            <div class="mx-auto max-w-7xl py-20 sm:px-6 lg:px-8">
                 {{ $slot }}
             </div>
         </main>

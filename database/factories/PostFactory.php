@@ -22,8 +22,8 @@ class PostFactory extends Factory
     {
         return [
             'title' => fake()->sentence(),
-            'author_id' => User::factory(),
-            'category_id' => Category::factory(),
+            'author_id' => User::query()->inRandomOrder()->value('id'),
+            'category_id' => Category::query()->inRandomOrder()->value('id'),
             'slug' => Str::slug(fake()->sentence()),
             'texts' => fake()->paragraph()
         ];
